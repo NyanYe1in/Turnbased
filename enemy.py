@@ -47,6 +47,10 @@ class Demon(Enemy):
                          hp= 500, 
                          damage = 70)
 
+class Dragon(Enemy):
+
+    def __init__(self,spell):
+        super().__init__(name = "Dragon", hp = 1000, damage = 100)
 
 
 def enemy_spwan():
