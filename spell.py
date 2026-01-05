@@ -36,13 +36,16 @@ class ArcaneHammer(Spell):
     def __init__(self):
         super().__init__("Arcane Hammer 🔨", damage=40,mp=20)
 
+class ThunderBolt(Spell):
+    def __init__(self):
+        super().__init__(name = "Thunder Bolt", damage = 50, mp = 25)
 spell_list = [
     Fireball,
     ArcaneArrow,
     ShadowBall,
     ArcaneSword,
-    ArcaneHammer
-]
+    ArcaneHammer,
+    ThunderBolt]
 
 
 
