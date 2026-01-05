@@ -45,7 +45,8 @@ spell_list = [
     ShadowBall,
     ArcaneSword,
     ArcaneHammer,
-    ThunderBolt]
+    ThunderBolt
+    ]
 
 
 
